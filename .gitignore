@@ -1,0 +1,26 @@
+# Large data: FASTQ, trimmed reads, reference, Salmon index and quantifications
+data/fastq/
+data/trimmed/
+data/reference/
+data/salmon/
+*.fastq.gz
+*.fq.gz
+*.sra
+
+# Regenerated outputs (committed figures in results/figures/ stay tracked)
+results/fastqc/
+results/tables/
+results/sessionInfo.txt
+tests/synthetic/
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Editors / OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store

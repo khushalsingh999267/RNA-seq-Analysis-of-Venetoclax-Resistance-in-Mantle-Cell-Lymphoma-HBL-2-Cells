@@ -1,0 +1,29 @@
+# Software for the whole analysis. The original 2025 run used the Leeds ARC4 HPC
+# modules (Trim Galore 0.6.6, Salmon "latest") and a local RStudio whose package
+# versions weren't recorded. The pins below are the versions this repository was
+# re-tested with (see README "Tools and versions").
+#
+#   conda env create -f environment.yml
+#   conda activate venetoclax-rnaseq
+name: venetoclax-rnaseq
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  # read QC, trimming, quantification
+  - fastqc=0.12.1
+  - trim-galore=0.6.10
+  - salmon=1.10.3
+  - wget
+  # R analysis (Bioconductor 3.18)
+  - r-base=4.3
+  - bioconductor-tximport=1.30
+  - bioconductor-deseq2=1.42
+  - bioconductor-apeglm=1.24
+  - bioconductor-org.hs.eg.db=3.18
+  - bioconductor-clusterprofiler=4.10
+  - bioconductor-enrichplot=1.22
+  - r-pheatmap=1.0.12
+  - r-ggplot2=3.5
+  - r-ggrepel=0.9
+  - r-dplyr=1.1

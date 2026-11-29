@@ -1,22 +1,9 @@
-#!/bin/bash
-
-in_dir="/nobackup/biol5178M/group1"
-out_dir="/home/home02/vmtk5639/myproject/trimmed_read"
-
-mkdir -p "$out_dir"
-
-for sample in "$in_dir"/*.fastq.gz; do
-base=$(basename "$sample" .fastq.gz)
-/nobackup/leedsomics_tools/TrimGalore-0.6.6/trim_galore \
---quality 20 \
---length 36 \
---cores 14 \
---output_dir "$out_dir" \
-"$sample" &
-done
-wait
-
-
+# Trim Galore 0.6.6 / Cutadapt reports from the original run on the Leeds ARC4 HPC (2025)
+#
+# These were originally pasted below the trimming loop in trim.sh, which stopped that
+# file from running as a script. They are kept here as a record of the real run.
+# Sections are in processing order; the first one is incomplete because its summary header wasn't pasted. Match sections to runs via
+# "Total reads processed", which equals the ENA read_count, e.g. 22,802,467 = SRR7407805.
 
 == Adapter 1 ===
 
@@ -537,5 +524,3 @@ RUN STATISTICS FOR INPUT FILE: /nobackup/biol5178M/group1/SRR7407807.fastq.gz
 Sequences removed because they became shorter than the length cutoff of 36 bp:	23641 (0.1%)
 
 ALL DONEEEEEEE!!!!!!!
-
-
