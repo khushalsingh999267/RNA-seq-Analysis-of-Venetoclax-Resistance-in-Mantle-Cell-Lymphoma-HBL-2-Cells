@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Download the six single-end FASTQ files (BioProject PRJNA477352) from ENA.
-# ~9 GB in total.
+# 4.4 GB in total (ENA fastq_bytes). A full run needs about 10 GB of free disk.
 set -euo pipefail
 source "$(dirname "$0")/config.sh"
 mkdir -p "$FASTQ_DIR"
