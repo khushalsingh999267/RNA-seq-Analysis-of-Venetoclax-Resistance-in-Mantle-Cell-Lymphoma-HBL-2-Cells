@@ -104,7 +104,7 @@ Run from the repository root. `THREADS` defaults to 4. Paths are set in `scripts
 environment variables.
 
 ```bash
-bash scripts/00_download_fastq.sh          # ~9 GB from ENA
+bash scripts/00_download_fastq.sh          # 4.4 GB from ENA
 THREADS=8 bash scripts/01_trim_galore.sh   # FastQC + Trim Galore
 THREADS=8 bash scripts/02_salmon_index.sh  # GENCODE v44 index (~30 min) + tx2gene CSV
 THREADS=8 bash scripts/03_salmon_quant.sh  # data/salmon/<run>_trimmed_quant/quant.sf
